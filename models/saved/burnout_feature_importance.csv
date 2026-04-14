@@ -1,0 +1,16 @@
+feature,importance
+score_trend,0.2280325
+avg_score,0.18277185
+late_submissions_trend,0.17993431
+active_days,0.12135969
+night_activity_ratio,0.11319827
+imd_numeric,0.059155647
+submission_pace_change,0.037149534
+engagement_shrink,0.020229002
+total_clicks,0.015405186
+avg_days_early,0.013694835
+num_assessments,0.0101149
+std_score,0.006261724
+late_early_ratio,0.005188646
+num_of_prev_attempts,0.0041839313
+score_consistency_drop,0.003320035

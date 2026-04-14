@@ -1,0 +1,9 @@
+{
+  "model": "placement_radar",
+  "best_auc": 0.9826,
+  "all_auc": {
+    "xgb": 0.9819,
+    "rf": 0.9798,
+    "lr": 0.9826
+  }
+}

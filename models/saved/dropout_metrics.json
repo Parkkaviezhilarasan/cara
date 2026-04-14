@@ -1,0 +1,13 @@
+{
+  "model": "dropout_prediction",
+  "auc_scores": {
+    "xgb": 0.8695,
+    "rf": 0.8648,
+    "lr": 0.8607,
+    "ensemble": 0.8683
+  },
+  "best_auc": 0.8695,
+  "best_model": "xgb",
+  "train_size": 4000,
+  "test_size": 1000
+}

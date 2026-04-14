@@ -1,0 +1,38 @@
+[
+  {
+    "module": "Dropout Prediction",
+    "best_auc": 0.5042,
+    "all_auc": {
+      "rf": 0.5042,
+      "lr": 0.4913,
+      "xgb": 0.4796
+    }
+  },
+  {
+    "module": "Burnout Predictor",
+    "best_auc": 0.8762,
+    "all_auc": {
+      "rf": 0.7643,
+      "lr": 0.8762,
+      "xgb": 0.8744
+    }
+  },
+  {
+    "module": "Confusion Heatmap",
+    "best_auc": 0.8524,
+    "all_auc": {
+      "rf": 0.7378,
+      "lr": 0.8524,
+      "xgb": 0.8162
+    }
+  },
+  {
+    "module": "Social Isolation",
+    "best_auc": 0.9941,
+    "all_auc": {
+      "rf": 0.5,
+      "lr": 0.9941,
+      "xgb": 0.4224
+    }
+  }
+]

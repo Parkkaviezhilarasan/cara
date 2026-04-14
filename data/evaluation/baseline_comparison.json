@@ -1,0 +1,89 @@
+[
+  {
+    "baseline": "B1: Demographics Only",
+    "best_model": "xgb",
+    "best_auc": 0.8794,
+    "all_models": {
+      "lr": {
+        "auc": 0.8586,
+        "f1": 0.7615
+      },
+      "rf": {
+        "auc": 0.8711,
+        "f1": 0.748
+      },
+      "xgb": {
+        "auc": 0.8794,
+        "f1": 0.7369
+      }
+    },
+    "n_features": 7
+  },
+  {
+    "baseline": "B2: LMS Activity Only",
+    "best_model": "rf",
+    "best_auc": 0.8764,
+    "all_models": {
+      "lr": {
+        "auc": 0.8695,
+        "f1": 0.7789
+      },
+      "rf": {
+        "auc": 0.8764,
+        "f1": 0.7359
+      },
+      "xgb": {
+        "auc": 0.8697,
+        "f1": 0.7324
+      }
+    },
+    "n_features": 8
+  },
+  {
+    "baseline": "B3: Assessment Scores Only",
+    "best_model": "rf",
+    "best_auc": 0.8639,
+    "all_models": {
+      "lr": {
+        "auc": 0.859,
+        "f1": 0.7619
+      },
+      "rf": {
+        "auc": 0.8639,
+        "f1": 0.7099
+      },
+      "xgb": {
+        "auc": 0.856,
+        "f1": 0.7057
+      }
+    },
+    "n_features": 8
+  },
+  {
+    "baseline": "B4: All Features Single Model",
+    "best_model": "rf",
+    "best_auc": 0.8676,
+    "all_models": {
+      "lr": {
+        "auc": 0.8607,
+        "f1": 0.7789
+      },
+      "rf": {
+        "auc": 0.8676,
+        "f1": 0.7183
+      },
+      "xgb": {
+        "auc": 0.8666,
+        "f1": 0.7251
+      }
+    },
+    "n_features": 25
+  },
+  {
+    "baseline": "CARA Multi-Signal Ensemble",
+    "best_model": "voting_ensemble",
+    "best_auc": 0.8683,
+    "f1": 0.7796,
+    "n_features": 25
+  }
+]

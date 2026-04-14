@@ -1,0 +1,6 @@
+Model,AUC,Features
+B1: Demographics Only,0.8794,7
+B2: LMS Activity Only,0.8764,8
+B3: Assessment Scores Only,0.8639,8
+B4: All Features Single Model,0.8676,25
+CARA Multi-Signal Ensemble,0.8683,25

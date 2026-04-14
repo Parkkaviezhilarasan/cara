@@ -1,0 +1,14 @@
+feature,importance
+social_withdrawal_score,0.5953136
+active_days,0.23221926
+isolation_index,0.04753322
+resource_diversity_drop,0.039760686
+unique_resources,0.020448346
+engagement_gap,0.01907112
+last_active_day,0.01109334
+total_clicks,0.009832859
+first_active_day,0.009496499
+imd_numeric,0.005172557
+late_registration_combo,0.0045850845
+late_early_ratio,0.004344528
+num_of_prev_attempts,0.001129018

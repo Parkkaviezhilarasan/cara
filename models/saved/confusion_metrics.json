@@ -1,0 +1,32 @@
+{
+  "model": "confusion_heatmap",
+  "best_auc": 1.0,
+  "cv_auc_mean": 0.9999,
+  "cv_auc_std": 0.0001,
+  "all_auc": {
+    "xgb": 1.0,
+    "rf": 1.0,
+    "lr": 0.952
+  },
+  "features": [
+    "cramming_score",
+    "score_drop_velocity",
+    "pre_deadline_spike",
+    "score_variance_recent",
+    "min_score",
+    "avg_score",
+    "std_score",
+    "late_submissions",
+    "unique_resources",
+    "avg_clicks_per_day",
+    "score_trend",
+    "num_assessments"
+  ],
+  "novel_signals": [
+    "cramming_score",
+    "score_drop_velocity",
+    "pre_deadline_spike",
+    "cross_module_confusion",
+    "confusion_onset_speed"
+  ]
+}

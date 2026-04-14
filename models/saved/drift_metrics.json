@@ -1,0 +1,6 @@
+{
+  "model": "academic_drift",
+  "supervised_auc": 0.9999,
+  "anomaly_model": "IsolationForest",
+  "contamination": 0.15
+}

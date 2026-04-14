@@ -1,0 +1,35 @@
+{
+  "model": "burnout_predictor",
+  "best_auc": 1.0,
+  "cv_auc_mean": 0.9998,
+  "cv_auc_std": 0.0003,
+  "all_auc": {
+    "xgb": 1.0,
+    "rf": 1.0,
+    "lr": 0.9175
+  },
+  "features": [
+    "submission_pace_change",
+    "late_submissions_trend",
+    "score_consistency_drop",
+    "engagement_shrink",
+    "night_activity_ratio",
+    "avg_days_early",
+    "score_trend",
+    "late_early_ratio",
+    "active_days",
+    "total_clicks",
+    "std_score",
+    "num_assessments",
+    "avg_score",
+    "imd_numeric",
+    "num_of_prev_attempts"
+  ],
+  "novel_signals": [
+    "submission_pace_change",
+    "night_activity_ratio",
+    "score_consistency_drop",
+    "engagement_shrink",
+    "late_submissions_trend"
+  ]
+}
